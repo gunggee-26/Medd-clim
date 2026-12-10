@@ -12,8 +12,8 @@ img{max-width:100%;display:block}
 .site-header{position:sticky;top:0;background:#fff;border-bottom:3px solid var(--red);z-index:10}
 .nav{display:flex;align-items:center;justify-content:space-between;padding:.6rem 0;gap:1rem;flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:.6rem;text-decoration:none}
-.logo img{height:44px;width:auto}
-.logo-text{font-family:var(--title);font-weight:900;font-size:1.25rem;color:var(--red);letter-spacing:.5px}
+.logo img{height:30px;width:auto}
+.logo-text{font-family:var(--title);font-weight:900;font-size:1.05rem;color:var(--red);letter-spacing:.5px}
 .logo-text em{font-style:normal;color:var(--navy)}
 nav{display:flex;gap:1.3rem;align-items:center;flex-wrap:wrap}
 nav a{text-decoration:none;color:var(--navy);font-family:var(--cond);text-transform:uppercase;font-size:1rem;letter-spacing:.5px}
@@ -29,7 +29,7 @@ nav a:hover{color:var(--red)}
 .hero-inner{display:grid;grid-template-columns:1.25fr 1fr;min-height:640px}
 .hero-text{padding:3rem 2rem 3rem max(4vw,calc((100vw - 1140px)/2));text-align:center}
 .brand{display:flex;align-items:center;justify-content:center;gap:1.2rem;margin-bottom:.6rem}
-.brand-logo{height:110px;width:auto}
+.brand-logo{height:84px;width:auto}
 .brand-medd{font-family:var(--title);font-weight:900;color:var(--red);font-size:clamp(3rem,7vw,5rem);line-height:.9;letter-spacing:2px}
 .brand-clim{font-family:var(--title);font-weight:900;color:var(--navy);font-size:clamp(1.4rem,3.4vw,2.4rem);line-height:1.1;border-top:3px solid var(--red);border-bottom:3px solid var(--red);padding:.1rem 0}
 .tagline{font-family:var(--cond);color:var(--red);font-size:1.2rem;text-transform:uppercase;margin:.6rem 0 1.2rem}
@@ -69,10 +69,10 @@ h2::after{content:"";flex:0 0 80px;height:4px;background:var(--red)}
 .gallery img{width:100%;aspect-ratio:1;object-fit:cover;background:#dbe5f3}
 .gallery figcaption{padding:.7rem .9rem;font-size:.85rem;color:var(--navy);font-weight:700}
 .rating{font-size:1.1rem;margin-bottom:1.5rem}
-.stars{color:#f5b301;font-size:1.3rem;letter-spacing:2px}
+.stars{color:var(--red);font-size:1.3rem;letter-spacing:2px}
 .reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
 .reviews blockquote{background:var(--ice);border-radius:var(--radius);padding:1.2rem 1.3rem;border-left:5px solid var(--red)}
-.reviews blockquote::before{content:"★★★★★";color:#f5b301;display:block;font-size:.9rem;margin-bottom:.3rem}
+.reviews blockquote::before{content:"★★★★★";color:var(--red);display:block;font-size:.9rem;margin-bottom:.3rem}
 .reviews cite{display:block;margin-top:.6rem;font-style:normal;font-weight:800;font-size:.82rem;color:var(--navy)}
 .note{color:var(--muted);font-size:.88rem;margin-top:1rem}
 .two-col{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
@@ -95,14 +95,22 @@ h2::after{content:"";flex:0 0 80px;height:4px;background:var(--red)}
   .hero-inner,.two-col{grid-template-columns:1fr}
   .hero-text{padding:2rem 4%}
   .hero-visual{clip-path:none;min-height:320px}.hero-visual::before{display:none}
-  .brand-logo{height:80px}
+  .brand-logo{height:64px}
   nav a:not(.btn){display:none}
   .pictos li{padding:0 .35rem;font-size:.68rem}
   .pictos span{font-size:1.5rem}
-  .logo-text{font-size:.95rem;white-space:nowrap}.logo img{height:32px}
+  .logo-text{font-size:.9rem;white-space:nowrap}.logo img{height:26px}
   .btn-small{white-space:nowrap}
   .btn-small{padding:.4rem .7rem;font-size:.8rem}
   .logo-text em{display:none}
   .nav{flex-wrap:nowrap}
   .navy-bar{font-size:1.25rem}
 }
+.ic{width:1em;height:1em;vertical-align:-.15em;flex:none}
+.pictos .ic{font-size:2rem;color:var(--navy);margin-bottom:.2rem}
+.pictos li:nth-child(odd) .ic{color:var(--red)}
+.icon .ic{font-size:2.2rem;color:var(--red)}
+.navy-bar .ic{color:#fff}
+.phone-ico{color:#fff}.phone-ico .ic{font-size:1.1rem}
+.perks .ic,.loc .ic{color:var(--red)}
+.btn .ic{font-size:.95em}
