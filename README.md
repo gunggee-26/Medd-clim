@@ -7,5 +7,5 @@ Toutes les informations proviennent du profil public AlloVoisins :
 https://www.allovoisins.com/p/meddclimatisationetplomberie (consulté le 10/12/2026).
 
 ## À savoir
-- Le contact passe par le profil AlloVoisins (aucun téléphone ni e-mail public).
+- Téléphone : 07 66 21 46 61 (fourni par le client). Le profil AlloVoisins reste en lien secondaire.
 - Les photos sont chargées depuis les serveurs d'AlloVoisins. Pour plus de fiabilité, récupérer les originaux et les placer dans `img/`.
