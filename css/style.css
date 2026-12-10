@@ -7,7 +7,7 @@
   --r:14px; --shadow:0 12px 30px rgba(12,44,107,.12);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
+html{scroll-behavior:smooth}
 body{font-family:"Montserrat",system-ui,sans-serif;color:var(--ink);line-height:1.65;background:#fff;font-weight:500}
 img{max-width:100%;display:block}
 a{color:var(--blue)}
@@ -23,7 +23,7 @@ a{color:var(--blue)}
 .btn-sm{padding:.5rem 1rem;font-size:.9rem}
 
 /* En-tête */
-.header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 1px 0 var(--line)}
+.header{position:relative;z-index:20;background:#fff;box-shadow:0 1px 0 var(--line)}
 .header-in{display:flex;align-items:center;gap:2rem;height:66px}
 .brand{display:flex;align-items:center;gap:.5rem;text-decoration:none;color:var(--navy);font-weight:800;font-size:1rem;white-space:nowrap}
 .brand-ic{width:32px;height:32px;border-radius:9px;background:var(--red);color:#fff;display:grid;place-items:center;font-size:1rem}
