@@ -27,6 +27,7 @@ a{color:var(--blue)}
 .header-in{display:flex;align-items:center;gap:2rem;height:66px}
 .brand{display:flex;align-items:center;gap:.5rem;text-decoration:none;color:var(--navy);font-weight:800;font-size:1rem;white-space:nowrap}
 .brand-ic{width:32px;height:32px;border-radius:9px;background:var(--red);color:#fff;display:grid;place-items:center;font-size:1rem}
+.brand-logo{height:32px;width:auto}
 .brand b{color:var(--red);font-weight:900}
 .menu{display:flex;gap:1.6rem;margin-left:auto}
 .menu a{color:var(--navy);text-decoration:none;font-weight:600;font-size:.92rem}
